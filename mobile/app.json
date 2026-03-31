@@ -1,0 +1,62 @@
+{
+  "expo": {
+    "name": "Brixlore",
+    "slug": "brick-tail",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/adaptive-icon.png",
+    "userInterfaceStyle": "dark",
+    "scheme": "brixlore",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#E50914",
+          "sounds": []
+        }
+      ]
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.brixlore.mobile",
+      "infoPlist": {
+        "UIBackgroundModes": ["audio", "remote-notification"]
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "80cdf03f-fa5e-4e07-a9f3-909bca6a98f2"
+      },
+      "apiUrl": "https://brick-tales-web-production.up.railway.app",
+      "r2WorkerBaseUrl": "https://nameless-paper-20a2.syedasadullahkazmik.workers.dev"
+    },
+    "android": {
+      "googleServicesFile": "./google-services.json",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0b0b0e"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "WAKE_LOCK",
+        "POST_NOTIFICATIONS",
+        "FOREGROUND_SERVICE",
+        "FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+      ],
+      "package": "com.brixlore.mobile"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "owner": "asadullah-kazmi"
+  }
+}
